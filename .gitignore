@@ -1,0 +1,20 @@
+# Original archival files include a MAT file larger than GitHub permits.
+data/cache/
+archive/
+docs/
+# Generated artifacts; run the documented MATLAB commands to reproduce.
+outputs/
+figures/
+*.asv
+*.m~
+matlab_crash_dump*
+*.log
+.DS_Store
+Thumbs.db
+# Local access configuration and secrets must never be published.
+data/provider_config.json
+.env
+.env.*
+.cdsapirc
+*.key
+*.pem
